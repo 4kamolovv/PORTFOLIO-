@@ -1429,3 +1429,14 @@ sahifa chetidan kesilib qolmasligi uchun karta ichida ushlab turamiz */
     height: auto;
   }
 }
+
+@media (max-width: 640px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .proj-btn {
+    display: none;
+  }
+}
