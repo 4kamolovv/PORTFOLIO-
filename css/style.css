@@ -598,7 +598,7 @@
 }
 
 .contact-section {
-  padding-block: 60px;
+  padding-block: 60px 20pxte;
   align-items: center;
   justify-content: center;
   background-color: rgba(2, 13, 28, 0.85);
